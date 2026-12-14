@@ -1,0 +1,4 @@
+# los pesos del modelo pesan 476 MB y GitHub no acepta archivos de más de 100 MB
+*.pt
+.ipynb_checkpoints/
+__pycache__/
